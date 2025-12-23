@@ -1,0 +1,19 @@
+{
+  "name": "Learn3 - Web3 Education Platform",
+  "short_name": "Learn3",
+  "description": "A modern portal to master Web3, NFTs, chains, smart contracts, and DeFi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b14",
+  "theme_color": "#7c3aed",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/src/assets/learn33.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
